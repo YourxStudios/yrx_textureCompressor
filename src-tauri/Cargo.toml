@@ -1,0 +1,17 @@
+[package]
+name = "texture-optimizer"
+version = "0.1.5"
+description = "GTA V and FiveM texture optimizer"
+authors = ["YRX"]
+edition = "2021"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+rayon = "1.10"
+serde_json = "1"
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tokio = { version = "1", features = ["io-util", "process", "sync"] }
+walkdir = "2"
